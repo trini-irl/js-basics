@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <div class="app panel"> 
+
+            <div class="hud">
+                <div class="score">Score: <span id="score">0</span></div>
+                <div class="small hint">Best of 5</div>
+            </div>
+
+            <h1 class="pixel"> Rock Paper Scissors ✊✋✌️ </h1>
+
+            <div class="buttons">
+                <button onclick="play('rock')">Rock</button>
+                <button onclick="play('paper')">Paper</button>
+                <button onclick="play('scissor')">Scissor</button>
+            </div>
+
+            <div class="output">
+                <p id="userChoice"></p>
+                <p id="computerChoice"></p>
+                <h2 id="result"></h2>
+                <div class="meter"><i id="meterFill" style="width:0%"></i></div>
+            </div>
+
+        </div>
+
+        <div class="floating-badge floating">Lvl 1</div>
+ 
+    <script src="script.js"></script>
+</body>
+</html>
